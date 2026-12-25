@@ -1,79 +1,66 @@
-# 🌌 Cosmo Merge: Planetary 2048
+# Cosmo Merge: Planetary 2048
 
-A hyper-addictive, cosmic-themed 2D physics drop-and-merge puzzle web game built for viral engagement, mobile and desktop play, and turnkey Google AdSense monetization.
+A browser-based planetary drop-and-merge puzzle game built with React, TypeScript, and Vite. The project includes a custom circle-physics engine and procedural audio generated with the Web Audio API.
 
-Play online: [https://cosmo-merge.vercel.app](https://cosmo-merge.vercel.app)
+**Play:** https://cosmo-merge.vercel.app
 
----
+## Features
 
-## 🚀 Game Features
+- 12-step planetary evolution chain.
+- Custom circle collision and merge simulation.
+- Procedural sound effects using the Web Audio API.
+- Keyboard, pointer, and touch-friendly gameplay.
+- Power-ups and score sharing.
+- Installable Progressive Web App support.
 
-- **Planetary Evolution Chain:** Fuse 12 celestial tiers from tiny Stardust all the way to Moon, Earth, Jupiter, Sun, Supernova, and Black Hole!
-- **Juicy Real-Time Physics:** Custom sub-stepped circle collision engine with impulse resolution, restitution, inertia, and rolling friction.
-- **Procedural Audio Synthesizer:** 100% zero-asset Web Audio API sound generator. Synthesizes melodic cosmic chimes on merges, bass impacts, drop whooshes, and ambient drone music.
-- **Cosmic Power-Ups:**
-  - 💥 **Supernova Bomb:** Vaporizes clustered or stuck planets.
-  - 🌀 **Gravity Vortex:** Sucks celestial bodies inward into an instant mass fusion singularity.
-  - 🔀 **Anti-Gravity Shake:** Gently jostles stacked planets to settle gaps.
-  - 🎁 **Rewarded Refill:** Refill abilities anytime by watching a short sponsor ad.
-- **Viral Growth & Retention:**
-  - 1-Click Social Sharing generating viral emoji grids and score challenges for WhatsApp, Twitter/X, Telegram, and Facebook.
-  - Responsive layout optimized for mobile touchscreens (iPhone/Android) and desktop mouse/keyboards.
-  - PWA Support (installable directly as an app).
-- **Monetization & AdSense Ready:**
-  - Standard responsive ad units (Header Leaderboard, Bottom Banner, Interstitial Game-Over modal slot).
-  - GDPR/CCPA-compliant Cookie Consent banner.
-  - Pre-built Privacy Policy & Terms of Service for instant AdSense approval.
+## Tech stack
 
----
+- React 19
+- TypeScript
+- Vite
+- Tailwind CSS
+- Web Audio API
+- Custom 2D circle-physics implementation
 
-## 🛠️ Tech Stack
+## Run locally
 
-- **Framework:** React 19 + TypeScript
-- **Bundler:** Vite
-- **Styling:** Tailwind CSS
-- **Physics Engine:** Custom 2D rigid-body circle physics with 6-step Verlet/Euler substepping
-- **Audio Engine:** Web Audio API (procedural oscillator sound synthesis)
-- **Deployment:** Vercel
-
----
-
-## 💰 Connecting Google AdSense to Make Revenue
-
-1. Obtain your **AdSense Publisher ID** (`ca-pub-XXXXXXXXXXXXXXXX`) from [Google AdSense](https://adsense.google.com).
-2. Set your environment variable in Vercel or your local `.env`:
-   ```bash
-   VITE_ADSENSE_CLIENT_ID=ca-pub-XXXXXXXXXXXXXXXX
-   ```
-3. Alternatively, uncomment the Google AdSense script tag in `index.html`.
-4. Deploy to Vercel — Google AdSense will automatically serve live ads in the designated responsive slots!
-
----
-
-## 🎮 How to Play
-
-1. **Aim:** Drag your cursor or finger across the drop container.
-2. **Drop:** Release to drop the celestial body.
-3. **Merge:** Collide two identical celestial bodies to evolve into the next tier.
-4. **Survive:** Don't let your planets cross and stay above the red danger line!
-
----
-
-## 📦 Local Development
+Requirements: Node.js 20 or later and npm.
 
 ```bash
-# Install dependencies
-npm install
-
-# Run dev server
+git clone https://github.com/FaaizNaved/cosmo-merge.git
+cd cosmo-merge
+npm ci
 npm run dev
+```
 
-# Build for production
+Vite prints the local development URL after the server starts.
+
+## Production build
+
+```bash
+npm run build
+npm run preview
+```
+
+## Configuration
+
+Copy `.env.example` to `.env.local` if you need to configure optional integrations. Never commit real credentials, publisher identifiers, analytics secrets, or private keys.
+
+## Contributing
+
+Bug reports, focused improvements, accessibility fixes, and documentation contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request.
+
+Before submitting a change, run:
+
+```bash
+npm ci
 npm run build
 ```
 
----
+## Project status and community
 
-## 📄 License
+This repository is being prepared for external contributions. Please use GitHub Issues to report reproducible bugs or propose improvements. A public repository or contribution guide does not imply a particular number of users, external contributors, or adoption; project activity is visible in the repository history.
 
-MIT © [Mohd Faaiz Naved](https://github.com/FaaizNaved)
+## License
+
+The project is licensed under the MIT License. See [LICENSE](LICENSE).
